@@ -1,27 +1,27 @@
 // Automatically load the app interface after splash screen ends
 document.addEventListener("DOMContentLoaded", () => {
-    // 2500ms coordinates directly with the 2.5s CSS bar growth animation length
+    console.log("DOM loaded, starting countdown...");
     setTimeout(() => {
         navigateTo('login-screen');
-    }, 2500); 
+    }, 2500); // 2.5 Seconds
 });
 
-/**
- * Handles view switching mechanics across the app showcase
- * @param {string} screenId - The ID selector of the target viewport screen container
- */
 function navigateTo(screenId) {
-    // Select all workspace screen panels
-    const screens = document.querySelectorAll('.screen');
+    console.log("Navigating to: " + screenId);
     
-    // Clear active modifiers across elements
+    // Find all screens and explicitly hide them using inline styles
+    const screens = document.querySelectorAll('.screen');
     screens.forEach(screen => {
+        screen.style.display = 'none';
         screen.classList.remove('active');
     });
 
-    // Mount target panel element view
+    // Find the target screen and explicitly show it
     const targetScreen = document.getElementById(screenId);
     if (targetScreen) {
+        targetScreen.style.display = 'block';
         targetScreen.classList.add('active');
+    } else {
+        console.error("Target screen not found: " + screenId);
     }
 }
