@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAF Shaheen College Portal - Cyber Neon Showcase</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="phone-container">
+        
+        <div id="splash-screen" class="screen active">
+            <div class="splash-content">
+                <p class="welcome-text">Welcome to</p>
+                <img src="logo.png" alt="BAF Shaheen Logo" class="neon-logo-img" onerror="this.style.display='none';">
+                <h1 class="college-title-neon">BAF Shaheen College Kurmitola</h1>
+                
+                <div class="loader-container">
+                    <div class="loader-bar"></div>
+                </div>
+                <span class="loading-status">Initializing System...</span>
+            </div>
+        </div>
+
+        <div id="login-screen" class="screen">
+            <div class="logo-area">
+                <div class="login-glow-circle">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+                <h2>SECURE ACCESS</h2>
+            </div>
+            <div class="login-form">
+                <div class="input-group">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="text" placeholder="User ID" value="Milon88">
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Password" value="••••••••">
+                </div>
+                <button class="btn-login" onclick="navigateTo('dashboard-screen')">BYPASS & ENTER</button>
+                <a href="#" class="forgot-pass">Recover Credentials?</a>
+            </div>
+        </div>
+
+        <div id="dashboard-screen" class="screen">
+            <div class="app-header">
+                <div class="header-user">
+                    <img src="avatar.png" alt="Milon PFP" class="header-avatar-img" onerror="this.src='https://ui-avatars.com/api/?name=Milon&background=00f3ff&color=000';">
+                    <span>Welcome <strong class="neon-text-cyan">Milon</strong></span>
+                </div>
+                <div class="header-actions">
+                    <i class="fa-brands fa-facebook-messenger pulse-slow"></i>
+                    <i class="fa-solid fa-right-from-bracket" onclick="navigateTo('login-screen')"></i>
+                </div>
+            </div>
+
+            <div class="grid-container">
+                <div class="grid-item neon-border-cyan"><i class="fa-regular fa-file-lines"></i><span>Homework</span></div>
+                <div class="grid-item neon-border-magenta"><i class="fa-solid fa-book"></i><span>Study Materials</span></div>
+                <div class="grid-item neon-border-yellow"><i class="fa-solid fa-timeline"></i><span>Timeline</span></div>
+                <div class="grid-item neon-border-green"><i class="fa-solid fa-user-check"></i><span>Attendance</span></div>
+                <div class="grid-item neon-border-red"><i class="fa-solid fa-wallet"></i><span>Wallet</span></div>
+                <div class="grid-item neon-border-cyan"><i class="fa-solid fa-graduation-cap"></i><span>Examination</span></div>
+                <div class="grid-item neon-border-magenta"><i class="fa-regular fa-calendar-days"></i><span>Lesson</span></div>
+                <div class="grid-item neon-border-yellow"><i class="fa-solid fa-bed"></i><span>Leave</span></div>
+                <div class="grid-item neon-border-green"><i class="fa-regular fa-bell"></i><span>Notice</span></div>
+                <div class="grid-item neon-border-cyan" onclick="navigateTo('profile-screen')"><i class="fa-regular fa-user"></i><span>Profile</span></div>
+                <div class="grid-item neon-border-magenta"><i class="fa-solid fa-chalkboard-user"></i><span>Teacher</span></div>
+                <div class="grid-item neon-border-red"><i class="fa-solid fa-gear"></i><span>Settings</span></div>
+            </div>
+        </div>
+
+        <div id="profile-screen" class="screen">
+            <div class="profile-header">
+                <i class="fa-solid fa-arrow-left back-btn" onclick="navigateTo('dashboard-screen')"></i>
+                <h3>SYSTEM PROFILE</h3>
+                <i class="fa-solid fa-pen edit-btn"></i>
+            </div>
+            
+            <div class="profile-card">
+                <div class="large-avatar-neon">
+                    <img src="avatar.png" alt="Milon Profile Picture" onerror="this.src='https://ui-avatars.com/api/?name=Milon&background=ff007f&color=fff';">
+                </div>
+                <h4 class="neon-text-magenta">Milon</h4>
+                <p>Class 8 (Section A)</p>
+                <small>Admission ID : 121212</small>
+            </div>
+
+            <div class="profile-tabs">
+                <span class="tab active-neon">Personal</span>
+                <span class="tab">Parents</span>
+                <span class="tab">Others</span>
+            </div>
+
+            <div class="profile-info-list">
+                <div class="info-row"><span class="label">Date of birth</span><span class="value-neon">2012-01-10</span></div>
+                <div class="info-row"><span class="label">Age</span><span class="value-neon">14</span></div>
+                <div class="info-row"><span class="label">Religion</span><span class="value-neon">Islam</span></div>
+                <div class="info-row"><span class="label">Phone number</span><span class="value-neon">+880 17XX-XXXXXX</span></div>
+                <div class="info-row"><span class="label">Email address</span><span class="value-neon">milon@cyber.edu</span></div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
