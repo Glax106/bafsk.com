@@ -20,7 +20,7 @@
     50% { transform: scale(1.03); box-shadow: 0 0 20px rgba(0, 243, 255, 0.6); }
 }
 
-/* ================= CONTAINER FRAMEwork ================= */
+/* ================= CONTAINER FRAMEWORK ================= */
 body {
     font-family: 'Segoe UI', Roboto, sans-serif;
     background: #030305;
@@ -55,8 +55,9 @@ body {
     color: var(--text-main);
 }
 
+/* FORCE SHOW ACTIVE SCREEN */
 .screen.active {
-    display: block;
+    display: block !important;
 }
 
 /* ================= INSANE SPLASH SCREEN ================= */
@@ -289,3 +290,4 @@ body {
 .neon-text-cyan { color: var(--neon-cyan); text-shadow: 0 0 5px var(--neon-cyan); }
 .neon-text-magenta { color: var(--neon-magenta); text-shadow: 0 0 5px var(--neon-magenta); }
 .pulse-slow { animation: pulseNeon 2.5s infinite alternate; }
+        
